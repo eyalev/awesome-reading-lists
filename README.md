@@ -66,6 +66,7 @@ Want to curate a list for someone who doesn't maintain their own? [Contributions
 
 ## Discovery Sites
 
+- [David Hauser: Most Recommended Books ↗](https://www.davidhauser.com/books/) - 1,050+ books ranked by how many of 44 founder and investor reading lists recommend them, with a page per list.
 - [Five Books ↗](https://fivebooks.com/) - Experts pick and discuss the five best books in their field, in interview form.
 - [Goodbooks ↗](https://www.goodbooks.io/) - Thousands of book recommendations from well-known people.
 - [Most Recommended Books ↗](https://www.mostrecommendedbooks.com/) - Aggregates book recommendations from famous founders, investors and authors.
